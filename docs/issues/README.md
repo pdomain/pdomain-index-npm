@@ -38,7 +38,7 @@ Provenance is in the [migration ledger](../context/github-issues-migration-ledge
 
 `docs/issues/` holds governed issue reports: bugs, silent failures, regressions, and investigations that need a durable record.
 
-Each report is a agentic-docs node.
+Each report is a agent-practice-docs node.
 
 ## Rules for each issue file
 
@@ -52,7 +52,7 @@ Each report is a agentic-docs node.
   - `Level:` `I1` for repo-wide scope, `I2` for a narrow scope.
   - `Status:` is the governed lifecycle, not the issue's open or closed state.
 
-- **Issue state versus governed status:** The agentic-docs lifecycle is `draft → active → implemented → retired`.
+- **Issue state versus governed status:** The agent-practice-docs lifecycle is `draft → active → implemented → retired`.
 
   Put the issue's own state on a **`Resolution:`** line in the Agent Index and in a final `## Resolution` section. The values are `Open`, `Resolved`, `Won't fix`, or `Duplicate`.
 
@@ -74,11 +74,11 @@ Each report is a agentic-docs node.
 
 - **Stage and reindex:** Under `mode = "git"` a new doc is invisible until `git add`.
 
-  Stage it, then run `agentic-docs reindex` and `agentic-docs check --strict` in the same turn.
+  Stage it, then run `agent-practice-docs reindex` and `agent-practice-docs check --strict` in the same turn.
 
 - **Template:** Copy `TEMPLATE.md` in this folder.
 
-  A top-of-file `<!-- agentic-docs: ignore -->` marker excludes it from the index.
+  A top-of-file `<!-- agent-practice-docs: ignore -->` marker excludes it from the index.
 
   Do not markdown-link to it from a governed doc. Refer to it by path in inline code.
 

@@ -28,4 +28,4 @@ __pycache__/
 # Agent gate log
 .ci-ai.log
 /.docgraph/
-/.agentic-docs/
+/.agent-practice-docs/

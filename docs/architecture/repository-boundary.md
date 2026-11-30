@@ -44,7 +44,7 @@ to the registry.
 ## Local gate and tooling releases
 
 The local gate is `just ci`. It runs typecheck, lint-check, format-check,
-actionlint, shell-check, tests, and the Agentic Docs strict check in that order. Tests build
+actionlint, shell-check, tests, and the Agent Practice Docs strict check in that order. Tests build
 TypeScript before running both the top-level and nested Node test files.
 The gate does not run the network smoke or the publish script.
 

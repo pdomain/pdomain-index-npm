@@ -21,7 +21,7 @@ The repository builds a read-only static npm registry. [Registry Format](../arch
 
 GitHub Pages serves packuments. Allowlisted publisher GitHub Releases serve package bytes. `scripts/publish-index.sh` rebuilds the registry and pushes the `gh-pages` branch. Nothing in this repo runs that command on a schedule.
 
-`just ci` is the local gate. It runs TypeScript checking, ESLint, Prettier, actionlint, shell syntax checks, the Node test suite, and the Agentic Docs strict check. [Repository boundary](../architecture/repository-boundary.md#local-gate-and-tooling-releases) records the gate and release process.
+`just ci` is the local gate. It runs TypeScript checking, ESLint, Prettier, actionlint, shell syntax checks, the Node test suite, and the Agent Practice Docs strict check. [Repository boundary](../architecture/repository-boundary.md#local-gate-and-tooling-releases) records the gate and release process.
 
 ## In flight
 
