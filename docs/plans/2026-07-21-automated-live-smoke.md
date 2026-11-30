@@ -155,8 +155,8 @@ After authorization, record the pushed commit, target URL, generated package/ver
 
 - [ ] **Step 4: Reconcile the issue and context only after success.**
 
-Record the accepted policy and successful evidence. Invoke `docgraph:doc-retirer` for issue closeout rather than deleting it by hand. Remove the resolved item from the roadmap and update current-state and intent only to match shipped behavior. Preserve historical decisions and GitHub provenance.
+Record the accepted policy and successful evidence. Invoke `agentic-docs:doc-retirer` for issue closeout rather than deleting it by hand. Remove the resolved item from the roadmap and update current-state and intent only to match shipped behavior. Preserve historical decisions and GitHub provenance.
 
 - [ ] **Step 5: Verify and commit closeout documentation.**
 
-Run `just ci`, reindex, `docgraph check --strict`, and `git diff --check`. Expected: all pass. Commit only the reviewed closeout docs. Do not push source changes without authorization.
+Run `just ci`, reindex, `agentic-docs check --strict`, and `git diff --check`. Expected: all pass. Commit only the reviewed closeout docs. Do not push source changes without authorization.

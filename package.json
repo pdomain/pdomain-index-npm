@@ -21,7 +21,7 @@
     "actionlint": "node scripts/actionlint.mjs",
     "shell:check": "bash -n scripts/do-release.sh scripts/release-common.sh tests/smoke/run.sh",
     "static-check": "npm run typecheck && npm run lint:check && npm run format:check && npm run actionlint && npm run shell:check",
-    "ci": "npm run static-check && npm test && docgraph check --strict",
+    "ci": "npm run static-check && npm test && agentic-docs check --strict --repo .",
     "regen-index": "npm run build --silent && node dist/scripts/regen-index.js",
     "smoke": "bash tests/smoke/run.sh",
     "test": "npm run build --silent && node --test --test-reporter=spec dist/tests/*.test.js dist/tests/**/*.test.js",

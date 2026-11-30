@@ -129,7 +129,7 @@ ci:
     set -euo pipefail
     if [[ -n "${AI:-}" ]]; then exec just --quiet _ai ci; fi
     just --quiet typecheck lint-check format-check actionlint shell-check test
-    docgraph check --strict
+    agentic-docs check --strict --repo .
 
 ci-slow:
     #!/usr/bin/env bash
